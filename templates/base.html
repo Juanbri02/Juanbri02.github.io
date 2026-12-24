@@ -35,18 +35,16 @@
                 {% endfor %}
             </nav>
             <div class="options">
-                <button type="button" id="theme" hidden><span class="to-light">{{ trans(key="light", lang=lang) }}</span><span class="to-dark">{{ trans(key="dark", lang=lang) }}</span></button>
-                {% if current and current.translations | length > 1 %}
-                    <span>
-                        {% for t in current.translations | sort(attribute="lang") %}
-                            {% if not loop.first %}|{% endif %}
-                            {% if t.lang == lang %}
-                                <span class="current">{{ t.lang }}</span>
-                            {% else %}
-                                <a lang="{{ t.lang }}" hreflang="{{ t.lang }}" title="{{ trans(key="switch_language", lang=lang) }}" href="{{ t.permalink | safe }}">{{ t.lang }}</a>
-                            {% endif %}
-                        {% endfor %}
-                    </span>
+                <button type="button" id="theme" hidden aria-label="{{ trans(key="switch_theme", lang=lang) }}" title="{{ trans(key="switch_theme", lang=lang) }}">
+                    <svg class="to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+                    <svg class="to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+                </button>
+                {% if current %}
+                    {% for t in current.translations %}
+                        {% if t.lang != lang %}
+                            <a lang="{{ t.lang }}" hreflang="{{ t.lang }}" title="{{ trans(key="switch_language", lang=lang) }}" href="{{ t.permalink | safe }}">{{ t.lang }}</a>
+                        {% endif %}
+                    {% endfor %}
                 {% endif %}
             </div>
         </div>
@@ -57,6 +55,10 @@
     <main>
         {% block content %} {% endblock %}
     </main>
+    <footer>
+        <a href="mailto:juanbrieva@gmail.com">juanbrieva@gmail.com</a>
+        <a href="/CV.pdf">CV</a>
+    </footer>
     <script>
         const themeButton = document.getElementById("theme");
         if (themeButton) {

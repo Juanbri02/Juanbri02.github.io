@@ -45,8 +45,7 @@ smart_punctuation = true
 bottom_footnotes = true
 
 [translations]
-light = "light"
-dark = "dark"
+switch_theme = "Switch between light and dark"
 papers_and_theses = "Papers and theses"
 switch_language = "Español"
 
@@ -55,8 +54,7 @@ title = "Web de Juan Brieva"
 description = "Mi página web personal"
 
 [languages.es.translations]
-light = "claro"
-dark = "oscuro"
+switch_theme = "Cambiar entre claro y oscuro"
 papers_and_theses = "Artículos y trabajos"
 switch_language = "English"
 

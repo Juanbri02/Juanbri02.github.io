@@ -76,5 +76,3 @@ Medallas de oro y de plata en la Olimpiada Matemática Española.
 {% entry(when="2020") %}
 Medalla de plata en la Olimpiada Española de Física.
 {% end %}
-
-Puedes encontrar mi CV completo [aquí](/CV.pdf) (en inglés).

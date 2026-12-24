@@ -76,5 +76,3 @@ Gold and silver medals at the Spanish Mathematical Olympiad.
 {% entry(when="2020") %}
 Silver medal at the Spanish Physics Olympiad.
 {% end %}
-
-You can find my complete CV [here](/CV.pdf).
