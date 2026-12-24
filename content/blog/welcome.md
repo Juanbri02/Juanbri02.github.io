@@ -1,4 +1,5 @@
 +++
+draft = true
 title = "Welcome to my blog"
 date = 2025-06-04
 template="post.html"

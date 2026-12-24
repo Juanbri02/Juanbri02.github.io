@@ -1,15 +1,20 @@
+{% if lang == config.default_language %}{% set prefix = "" %}{% else %}{% set prefix = "/" ~ lang %}{% endif %}
+{% if page %}{% set current = page %}{% elif section %}{% set current = section %}{% else %}{% set current = false %}{% endif %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ lang }}">
 
 <head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1" name="viewport">
     {% block title %}
-        <title>Juan Brieva's Website</title>
+        <title>Juan Brieva</title>
     {% endblock title %}
     <link href="/css/main.css" rel="stylesheet">
-    <script src="/footnotes.js"></script>
-    <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ get_url(path="rss.xml", trailing_slash=false) }}">
+    {% if current %}
+        {% for t in current.translations %}
+            <link rel="alternate" hreflang="{{ t.lang }}" href="{{ t.permalink | safe }}">
+        {% endfor %}
+    {% endif %}
 </head>
 
 
@@ -21,12 +26,21 @@
         {% block nav %}
             <div class="navbar">
                 {% for navitem in config.extra.nav %}
-                    {% if section and section.path == navitem.path %}
-                        <span style="color: #ccc; text-decoration: underline; padding: 5px">{{ navitem.en}}</span>
+                    {% set href = prefix ~ navitem.path %}
+                    {% if lang == "es" %}{% set label = navitem.es %}{% else %}{% set label = navitem.en %}{% endif %}
+                    {% if section and section.path == href %}
+                        <span style="color: #ccc; text-decoration: underline; padding: 5px">{{ label }}</span>
                     {% else %}
-                        <a style="padding: 5px" href="{{ navitem.path }}">{{ navitem.en }}</a>
+                        <a style="padding: 5px" href="{{ href | safe }}">{{ label }}</a>
                     {% endif %}
                 {% endfor %}
+                {% if current %}
+                    {% for t in current.translations %}
+                        {% if t.lang != lang %}
+                            <a class="navlang" lang="{{ t.lang }}" hreflang="{{ t.lang }}" href="{{ t.permalink | safe }}">{{ trans(key="switch_language", lang=lang) }}</a>
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
             </div>
             <hr>
         {% endblock nav %}

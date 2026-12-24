@@ -5,10 +5,9 @@ template = "posts.html"
 page_template = "post.html"
 paginate_by = 25
 
-
 [extra]
-summary = "Where I cover my projects"
+summary = "Papers, theses and other projects"
 head_title = "Projects"
 +++
 
-Here you can find some of the projects I have worked in.
+Here you can find some of the projects I have worked on.

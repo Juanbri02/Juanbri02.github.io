@@ -1,4 +1,5 @@
 +++
+draft = true
 title = "My Blog"
 description = "Posts"
 sort_by = "date"

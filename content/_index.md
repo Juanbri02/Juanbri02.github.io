@@ -4,17 +4,13 @@ description = "Juan Brieva Ramírez"
 
 [extra]
 head_title = "Home"
-lang = "en"
-
 +++
-{% side_picture(image = "\me.jpg", alt = "Graduation Picture") %} 
-I'm Juan, a **Mathematics** and **Physics Engineering** graduate student currently pursuing a M2 Master of Fundamental Mathematics at [IMJ-PRG](https://www.imj-prg.fr/), enrolled at [Université Paris Cité](https://u-paris.fr/) supported by a [PGSM Master](https://sciencesmaths-paris.fr/en/pgsm-master) scholarship. My academic intrests are broad, and lie between geometry, algebra, number theory, and mathematical physics. I studied my undergraduate degree at [CFIS](https://cfis.upc.edu/en)-[UPC](https://upc.edu/en) in *Barcelona*, and I have pursued research at institutions such as the [University of Oxford](https://www.ox.ac.uk/) or [ICMAT](https://www.icmat.es/). Outside academia I am also intrested in diverse topics, such as computer science, philosophy, literature, cinema, and others which I hope I'll cover here.
 
+I'm Juan, a mathematician with a background in **Mathematics** and **Engineering Physics**. In September 2026 I defended my [master's thesis](/projects/tfm/) in the M2 of Fundamental Mathematics at [Université Paris Cité](https://u-paris.fr/) and [IMJ-PRG](https://www.imj-prg.fr/), supported by a [PGSM Master](https://sciencesmaths-paris.fr/en/pgsm-master) scholarship.
 
-{% end %}
+My academic interests are broad, and lie between geometry, algebra, number theory, and mathematical physics. Lately I have been working on symplectic geometry, and in particular on [singular symplectic reduction](/projects/stratified-singular-symplectic-reduction/). I studied my undergraduate degrees at [CFIS](https://cfis.upc.edu/en)-[UPC](https://upc.edu/en) in *Barcelona*, and I have pursued research at institutions such as the [University of Oxford](https://www.ox.ac.uk/) and [ICMAT](https://www.icmat.es/). Outside academia I am also interested in computer science, philosophy, literature, and cinema.
 
 ## Contact
 
 - Email: [juanbrieva@gmail.com](mailto:juanbrieva@gmail.com)
 - GitHub: [juanbri02](https://github.com/Juanbri02)
-

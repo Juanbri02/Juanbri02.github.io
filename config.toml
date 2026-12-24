@@ -44,18 +44,24 @@ smart_punctuation = true
 
 bottom_footnotes = true
 
-[languages]
-[languages.en]
+[translations]
+minutes = "min"
+back_to_top = "back to top"
+switch_language = "Español"
 
 [languages.es]
+title = "Web de Juan Brieva"
+description = "Mi página web personal"
 
-
+[languages.es.translations]
+minutes = "min"
+back_to_top = "volver arriba"
+switch_language = "English"
 
 [extra]
-# Pages included in the navBar
-nav = [	{ path = "/", en = "Home", es = "Inicio" },
-		{ path = "/blog/", en = "Blog", es = "Blog" },
-		{ path = "/projects/", en = "Projects", es = "Proyectos" }, 
-		{ path = "/about/", en = "About", es = "Sobre mí" },
-	]
-
+# Pages included in the navBar (paths without the language prefix)
+nav = [
+	{ path = "/", en = "Home", es = "Inicio" },
+	{ path = "/projects/", en = "Projects", es = "Proyectos" },
+	{ path = "/about/", en = "About", es = "Sobre mí" },
+]

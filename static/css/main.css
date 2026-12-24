@@ -116,15 +116,9 @@ p {
     width: 100%;
 }
 
-.nonnavlang {
-    float: left;
-    visibility: hidden;
-    margin-left: 1em;
-}
-
 .navlang {
-    float: right;
-    margin-right: 1em;
+    margin-left: 1em;
+    padding: 5px;
 }
 
 body {
@@ -295,32 +289,3 @@ iframe {
   flex: 1;
   min-width: 200px;
 }
-
-/* Side picture */
-.side-picture {
-  float: left;
-  width: 200px;
-  height: auto;
-  border: 1px solid #444;
-  border-radius: 10px;
-  display: block;
-  margin-right: 1.5rem;
-  margin-bottom: 1rem;
-}
-
-
-.side-picture-row {
-  display: grid;
-  grid-template-columns: 200px 1fr;  /* 200 px = ancho de la foto  */
-  grid-auto-rows: auto;
-  column-gap: 1.5rem;
-  row-gap: 1rem;
-  margin: 2rem 0;
-}
-
-/* Limit the text container width on wide screens */
-.image-description {
-  flex: 1 1 300px; /* allow it to shrink/grow */
-  min-width: 250px; /* ensures wrapping works smoothly */
-}
-

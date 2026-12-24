@@ -8,7 +8,7 @@
     <div class="title-header-outer">
         <div class="title-header-inner">
             <h1>{{ page.title }}</h1>
-            <p>{{ page.date }} | {{ page.reading_time }} minutes</p>
+            <p>{{ page.date }} | {{ page.reading_time }} {{ trans(key="minutes", lang=lang) }}</p>
         </div>
     </div>
 {% endblock header %}
@@ -22,5 +22,5 @@
 
     {{ page.content | safe }}
 
-    <p class="back-to-top"><a href="#">↑ back to top ↑</a></p>
+    <p class="back-to-top"><a href="#">↑ {{ trans(key="back_to_top", lang=lang) }} ↑</a></p>
 {% endblock content %}
