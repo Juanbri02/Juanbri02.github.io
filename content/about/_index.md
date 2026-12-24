@@ -57,6 +57,10 @@ I am a mathematician who has worked mainly in symplectic geometry. My research s
 PGSM Master scholarship, Fondation Sciences Mathématiques de Paris.
 {% end %}
 
+{% entry(when="2025") %}
+CFIS | G-Research award for the best academic record *ex aequo*, class of 2025, UPC.
+{% end %}
+
 {% entry(when="2020 – 2025") %}
 CFIS full tuition and accommodation scholarship, UPC.
 {% end %}

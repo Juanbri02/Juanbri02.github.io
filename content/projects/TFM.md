@@ -19,11 +19,3 @@ This thesis was written as part of the M2 of Fundamental Mathematics at Universi
 {% end %}
 
 <a class="download" href="/projects/TFM/TFM.pdf" download>Download PDF</a>
-
-## Abstract
-
-The first part introduces stratified *b<sup>m</sup>*-symplectic spaces, in which the critical hypersurface lies inside the top stratum and never meets the incidences between strata. Their *b<sup>m</sup>*-tangent bundle is shown to be a stratified space, with a canonical weak smooth structure, precisely under Whitney's condition (A), as in the classical case. The symplectic structure is encoded by a Poisson bivector. *b<sup>m</sup>*-Hamiltonian actions are then defined on these spaces, and the expected reduction theorem is stated together with a scheme of its proof, which remains open.
-
-The second part looks for geometric spaces on which automata groups can act. Two manifolds are built from the binary tree: a three-dimensional thickening, and a surface with an *E*-structure whose singular locus is the tree itself. The action of the automorphism group of the tree lifts to neither, and this is not an accident. A theorem of Newman on periodic homeomorphisms rules out constructions of this kind for any group containing a non-trivial element of finite order that fixes a vertex and its incident edges, and Smith theory shows that the full automorphism group admits no faithful smooth action on any **Z**/2-acyclic manifold. Torsion-free automata groups, such as the Basilica group, escape both obstructions.
-
-Finally, the tree is realised as a Whitney (B)-regular smooth stratified space on which every subgroup of its automorphism group acts faithfully by isomorphisms of stratified spaces. The orbit space is always Hausdorff, and it is a closed half-line for level-transitive groups such as the Basilica group.

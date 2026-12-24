@@ -58,6 +58,10 @@ Soy un matemático que ha trabajado principalmente en geometría simpléctica. H
 Beca PGSM Master, Fondation Sciences Mathématiques de Paris.
 {% end %}
 
+{% entry(when="2025") %}
+Premio CFIS | G-Research al mejor expediente académico *ex aequo* de la promoción de 2025, UPC.
+{% end %}
+
 {% entry(when="2020 – 2025") %}
 Beca completa de matrícula y alojamiento del CFIS, UPC.
 {% end %}
