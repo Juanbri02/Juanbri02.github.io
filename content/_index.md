@@ -13,4 +13,3 @@ My academic interests are broad, and lie between geometry, algebra, number theor
 ## Contact
 
 - Email: [juanbrieva@gmail.com](mailto:juanbrieva@gmail.com)
-- GitHub: [juanbri02](https://github.com/Juanbri02)

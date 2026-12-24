@@ -13,4 +13,3 @@ Mis intereses académicos son amplios y se sitúan entre la geometría, el álge
 ## Contacto
 
 - Email: [juanbrieva@gmail.com](mailto:juanbrieva@gmail.com)
-- GitHub: [juanbri02](https://github.com/Juanbri02)
