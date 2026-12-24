@@ -111,14 +111,41 @@ p {
 }
 
 .navbar {
+    position: relative;
     text-align: center;
     display: inline-block;
     width: 100%;
 }
 
 .navlang {
-    margin-left: 1em;
-    padding: 5px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    font-size: 0.85em;
+    color: #777;
+}
+
+.navlang a:link,
+.navlang a:visited {
+    color: #777;
+}
+
+.navlang a:hover {
+    color: #2699b3;
+}
+
+.navlang span {
+    color: #ccc;
+}
+
+/* Not enough room beside the menu on phones: own line, still on the right */
+@media (max-width: 600px) {
+    .navlang {
+        position: static;
+        display: block;
+        text-align: right;
+        margin-top: 0.5em;
+    }
 }
 
 body {

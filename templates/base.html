@@ -34,12 +34,17 @@
                         <a style="padding: 5px" href="{{ href | safe }}">{{ label }}</a>
                     {% endif %}
                 {% endfor %}
-                {% if current %}
-                    {% for t in current.translations %}
-                        {% if t.lang != lang %}
-                            <a class="navlang" lang="{{ t.lang }}" hreflang="{{ t.lang }}" href="{{ t.permalink | safe }}">{{ trans(key="switch_language", lang=lang) }}</a>
-                        {% endif %}
-                    {% endfor %}
+                {% if current and current.translations | length > 1 %}
+                    <span class="navlang">
+                        {% for t in current.translations | sort(attribute="lang") %}
+                            {% if not loop.first %}|{% endif %}
+                            {% if t.lang == lang %}
+                                <span>{{ t.lang }}</span>
+                            {% else %}
+                                <a lang="{{ t.lang }}" hreflang="{{ t.lang }}" title="{{ trans(key="switch_language", lang=lang) }}" href="{{ t.permalink | safe }}">{{ t.lang }}</a>
+                            {% endif %}
+                        {% endfor %}
+                    </span>
                 {% endif %}
             </div>
             <hr>
