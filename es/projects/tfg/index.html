@@ -1,0 +1,116 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    
+    <title>From symplectic geometry and group actions to singular symplectic structures | Juan Brieva</title>
+
+    <script>
+        // Before the first paint, so the page never flashes in the wrong theme
+        try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link href="/css/main.css" rel="stylesheet">
+    
+        
+            <link rel="alternate" hreflang="en" href="https://juanbri.es/projects/tfg/">
+        
+            <link rel="alternate" hreflang="es" href="https://juanbri.es/es/projects/tfg/">
+        
+    
+</head>
+
+
+<body>
+    
+        <div class="navbar">
+            <nav class="menu">
+                
+                    
+                    
+                    <a href="/es/">Inicio</a>
+                
+                    
+                    
+                    <a href="/es/projects/">Proyectos</a>
+                
+                    
+                    
+                    <a href="/es/about/">Sobre mí</a>
+                
+            </nav>
+            <div class="options">
+                <button type="button" id="theme" hidden aria-label="Cambiar entre claro y oscuro" title="Cambiar entre claro y oscuro">
+                    <svg class="to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+                    <svg class="to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+                </button>
+                
+                    
+                        
+                            <a lang="en" hreflang="en" title="English" href="https://juanbri.es/projects/tfg/">en</a>
+                        
+                    
+                        
+                    
+                
+            </div>
+        </div>
+    
+    <header>
+        
+    <div class="title-header">
+            <h1>From symplectic geometry and group actions to singular symplectic structures</h1>
+            <p>Trabajo de Fin de Grado, mayo de 2025</p>
+    </div>
+
+    </header>
+    <main>
+        
+    
+
+    <div class="pdf-preview-row">
+  <a href="&#x2F;projects&#x2F;TFG&#x2F;TFG.pdf" target="_blank">
+    <img src="&#x2F;projects&#x2F;TFG&#x2F;TFG-frontpage.jpg" class="pdf-thumb" alt="Portada del TFG">
+  </a>
+  <div class="pdf-description">
+    <p>La reducción simpléctica aprovecha las simetrías de una variedad simpléctica para reducir su dimensión. Cuando la acción no es libre, el espacio reducido no es una variedad, sino un espacio estratificado: una unión de variedades simplécticas que encajan entre sí. Este trabajo estudia ese caso singular, en tres partes:</p>
+<ul>
+<li><strong>Reducción singular.</strong> Repasa la reducción clásica de Marsden–Weinstein y su generalización a acciones no libres, debida a Sjamaar y Lerman.</li>
+<li><strong>El fibrado cotangente de un grupo de Lie.</strong> Para un grupo de Lie compacto <em>G</em> con toro maximal <em>T</em>, la reducción de <em>T*G</em> por <em>T</em> × <em>T</em> es un espacio simpléctico estratificado cuya estratificación solo depende del álgebra de Lie de <em>G</em> y se describe mediante subsistemas de raíces. También estudia la reducción por la acción diagonal de <em>G</em>.</li>
+<li><strong>Variedades <em>b<sup>m</sup></em>-simplécticas.</strong> Repasa la reducción cuando la propia forma simpléctica tiene singularidades a lo largo de una hipersuperficie, y propone cómo extenderla a acciones no libres, una cuestión que se retoma después en <a href="/es/projects/stratified-singular-symplectic-reduction/">este artículo</a>.</li>
+</ul>
+<p>Desarrollé este proyecto bajo la dirección conjunta de <a rel="noopener" target="_blank" href="https://www.maths.ox.ac.uk/people/andrew.dancer">Andrew Dancer</a>, del Mathematical Institute de la Universidad de Oxford, y <a rel="noopener" target="_blank" href="https://web.mat.upc.edu/eva.miranda/nova/">Eva Miranda</a>, del laboratorio <a rel="noopener" target="_blank" href="https://sites.google.com/upc.edu/symcrea/">SYMCREA</a> de la Universitat Politècnica de Catalunya, durante el curso 24/25.</p>
+<p>La versión original entregada para su evaluación puede encontrarse <a rel="noopener" target="_blank" href="https://upcommons.upc.edu/entities/publication/43b4a816-cacd-4dd4-8d09-4b3d1ddbb1a4">aquí</a>; la de esta página es una versión posterior, corregida y actualizada para mayor claridad.</p>
+
+  </div>
+</div>
+<p><a class="download" href="/projects/TFG/TFG.pdf" download>Descargar PDF (en inglés)</a></p>
+
+
+
+    </main>
+    <footer>
+        <a href="mailto:juanbrieva@gmail.com">juanbrieva@gmail.com</a>
+        <a href="/CV.pdf">CV</a>
+    </footer>
+    <script>
+        const themeButton = document.getElementById("theme");
+        if (themeButton) {
+            themeButton.hidden = false;
+            themeButton.addEventListener("click", () => {
+                const root = document.documentElement;
+                const next = root.dataset.theme === "light" ? "dark" : "light";
+                root.dataset.theme = next;
+                try { localStorage.setItem("theme", next); } catch (e) {}
+            });
+        }
+    </script>
+</body>
+
+
+</html>

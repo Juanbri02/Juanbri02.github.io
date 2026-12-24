@@ -1,0 +1,56 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    
+    <title>404 Not Found</title>
+
+    <script>
+        // Before the first paint, so the page never flashes in the wrong theme
+        try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link href="/css/main.css" rel="stylesheet">
+    
+</head>
+
+
+<body>
+    
+    <header>
+        
+    <div class="title-header">
+            <h1>404 Error</h1>
+	        <p>The file or page you requested was not found</p>
+	        <p>Go back <a href="/">home</a></p>
+    </div>
+
+    </header>
+    <main>
+         
+    </main>
+    <footer>
+        <a href="mailto:juanbrieva@gmail.com">juanbrieva@gmail.com</a>
+        <a href="/CV.pdf">CV</a>
+    </footer>
+    <script>
+        const themeButton = document.getElementById("theme");
+        if (themeButton) {
+            themeButton.hidden = false;
+            themeButton.addEventListener("click", () => {
+                const root = document.documentElement;
+                const next = root.dataset.theme === "light" ? "dark" : "light";
+                root.dataset.theme = next;
+                try { localStorage.setItem("theme", next); } catch (e) {}
+            });
+        }
+    </script>
+</body>
+
+
+</html>

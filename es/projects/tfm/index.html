@@ -1,0 +1,114 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    
+    <title>Stratified bm-symplectic spaces and automata group actions | Juan Brieva</title>
+
+    <script>
+        // Before the first paint, so the page never flashes in the wrong theme
+        try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link href="/css/main.css" rel="stylesheet">
+    
+        
+            <link rel="alternate" hreflang="en" href="https://juanbri.es/projects/tfm/">
+        
+            <link rel="alternate" hreflang="es" href="https://juanbri.es/es/projects/tfm/">
+        
+    
+</head>
+
+
+<body>
+    
+        <div class="navbar">
+            <nav class="menu">
+                
+                    
+                    
+                    <a href="/es/">Inicio</a>
+                
+                    
+                    
+                    <a href="/es/projects/">Proyectos</a>
+                
+                    
+                    
+                    <a href="/es/about/">Sobre mí</a>
+                
+            </nav>
+            <div class="options">
+                <button type="button" id="theme" hidden aria-label="Cambiar entre claro y oscuro" title="Cambiar entre claro y oscuro">
+                    <svg class="to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+                    <svg class="to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+                </button>
+                
+                    
+                        
+                            <a lang="en" hreflang="en" title="English" href="https://juanbri.es/projects/tfm/">en</a>
+                        
+                    
+                        
+                    
+                
+            </div>
+        </div>
+    
+    <header>
+        
+    <div class="title-header">
+            <h1>Stratified b<sup>m</sup>-symplectic spaces and automata group actions</h1>
+            <p>Trabajo de Fin de Máster, septiembre de 2026</p>
+    </div>
+
+    </header>
+    <main>
+        
+    
+
+    <div class="pdf-preview-row">
+  <a href="&#x2F;projects&#x2F;TFM&#x2F;TFM.pdf" target="_blank">
+    <img src="&#x2F;projects&#x2F;TFM&#x2F;TFM-frontpage.jpg" class="pdf-thumb" alt="Portada del TFM">
+  </a>
+  <div class="pdf-description">
+    <p>La reducción simpléctica asume como hipótesis, en general, que el espacio de fases es una variedad simpléctica y que el grupo actúa libremente. Este trabajo estudia qué ocurre más allá de esas hipótesis, en dos partes:</p>
+<ul>
+<li><strong>Espacios <em>b<sup>m</sup></em>-simplécticos estratificados.</strong> Da una definición de espacios que presentan dos tipos de degeneración a la vez: los estratos que producen las acciones no libres y una <em>b<sup>m</sup></em>-singularidad a lo largo de una hipersuperficie. Es un primer paso hacia una teoría de reducción para ellos.</li>
+<li><strong>Acciones de grupos de autómatas.</strong> Estudia si las acciones de los grupos generados por autómatas finitos sobre el árbol binario pueden realizarse en una variedad diferenciable, o en un espacio estratificado diferenciable.</li>
+</ul>
+<p>Escribí este trabajo como parte del M2 de Matemáticas Fundamentales de la Université Paris Cité, bajo la dirección de <a rel="noopener" target="_blank" href="https://web.mat.upc.edu/eva.miranda/nova/">Eva Miranda</a> (Universitat Politècnica de Catalunya) y <a rel="noopener" target="_blank" href="https://webusers.imj-prg.fr/~andrzej.zuk/">Andrzej Żuk</a> (Université Paris Cité), y su defensa tuvo lugar en septiembre de 2026.</p>
+
+  </div>
+</div>
+<p><a class="download" href="/projects/TFM/TFM.pdf" download>Descargar PDF (en inglés)</a></p>
+
+
+
+    </main>
+    <footer>
+        <a href="mailto:juanbrieva@gmail.com">juanbrieva@gmail.com</a>
+        <a href="/CV.pdf">CV</a>
+    </footer>
+    <script>
+        const themeButton = document.getElementById("theme");
+        if (themeButton) {
+            themeButton.hidden = false;
+            themeButton.addEventListener("click", () => {
+                const root = document.documentElement;
+                const next = root.dataset.theme === "light" ? "dark" : "light";
+                root.dataset.theme = next;
+                try { localStorage.setItem("theme", next); } catch (e) {}
+            });
+        }
+    </script>
+</body>
+
+
+</html>

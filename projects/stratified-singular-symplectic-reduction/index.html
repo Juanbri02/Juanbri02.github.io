@@ -1,0 +1,103 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    
+    <title>Stratified singular symplectic reduction | Juan Brieva</title>
+
+    <script>
+        // Before the first paint, so the page never flashes in the wrong theme
+        try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link href="/css/main.css" rel="stylesheet">
+    
+        
+            <link rel="alternate" hreflang="es" href="https://juanbri.es/es/projects/stratified-singular-symplectic-reduction/">
+        
+            <link rel="alternate" hreflang="en" href="https://juanbri.es/projects/stratified-singular-symplectic-reduction/">
+        
+    
+</head>
+
+
+<body>
+    
+        <div class="navbar">
+            <nav class="menu">
+                
+                    
+                    
+                    <a href="/">Home</a>
+                
+                    
+                    
+                    <a href="/projects/">Projects</a>
+                
+                    
+                    
+                    <a href="/about/">About</a>
+                
+            </nav>
+            <div class="options">
+                <button type="button" id="theme" hidden aria-label="Switch between light and dark" title="Switch between light and dark">
+                    <svg class="to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+                    <svg class="to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+                </button>
+                
+                    
+                        
+                            <a lang="es" hreflang="es" title="Español" href="https://juanbri.es/es/projects/stratified-singular-symplectic-reduction/">es</a>
+                        
+                    
+                        
+                    
+                
+            </div>
+        </div>
+    
+    <header>
+        
+    <div class="title-header">
+            <h1>Stratified singular symplectic reduction</h1>
+            <p>Preprint, December 2026</p>
+    </div>
+
+    </header>
+    <main>
+        
+    
+
+    <p><strong>Authors:</strong> Juan Brieva, <a rel="noopener" target="_blank" href="https://www.maths.ox.ac.uk/people/andrew.dancer">Andrew Dancer</a>, <a rel="noopener" target="_blank" href="https://web.mat.upc.edu/eva.miranda/nova/">Eva Miranda</a></p>
+<p><strong>Preprint:</strong> <a rel="noopener" target="_blank" href="https://arxiv.org/abs/2612.05395">arXiv:2612.05395</a> [math.SG] · <a rel="noopener" target="_blank" href="https://arxiv.org/pdf/2612.05395">PDF</a></p>
+<h2 id="abstract">Abstract</h2>
+<p>We extend the theory of <em>b<sup>m</sup></em>-symplectic reduction to the situation where the group action is not free. For a <em>b<sup>m</sup></em>-Hamiltonian action of a compact connected Lie group on a compact connected <em>b<sup>m</sup></em>-symplectic manifold without boundary and with nonempty critical hypersurface <em>Z</em>, either the highest modular weight is nonzero on each connected component of <em>Z</em> or all modular weights vanish on every component of <em>Z</em>. In the first case, reduction on a compact critical component with a compact leaf gives the stratified symplectic quotient of that leaf by its full stabiliser. In the second, each component of the ordinary zero quotient meeting the critical set is stratified <em>b<sup>m</sup></em>-symplectic if the action is free on the intersection of the critical set with the zero level. The reduction statements themselves require no compactness of the ambient manifold.</p>
+
+
+
+    </main>
+    <footer>
+        <a href="mailto:juanbrieva@gmail.com">juanbrieva@gmail.com</a>
+        <a href="/CV.pdf">CV</a>
+    </footer>
+    <script>
+        const themeButton = document.getElementById("theme");
+        if (themeButton) {
+            themeButton.hidden = false;
+            themeButton.addEventListener("click", () => {
+                const root = document.documentElement;
+                const next = root.dataset.theme === "light" ? "dark" : "light";
+                root.dataset.theme = next;
+                try { localStorage.setItem("theme", next); } catch (e) {}
+            });
+        }
+    </script>
+</body>
+
+
+</html>

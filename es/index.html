@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    
+    <title>Inicio | Juan Brieva</title>
+
+    <script>
+        // Before the first paint, so the page never flashes in the wrong theme
+        try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link href="/css/main.css" rel="stylesheet">
+    
+        
+            <link rel="alternate" hreflang="es" href="https://juanbri.es/es/">
+        
+            <link rel="alternate" hreflang="en" href="https://juanbri.es/">
+        
+    
+</head>
+
+
+<body>
+    
+        <div class="navbar">
+            <nav class="menu">
+                
+                    
+                    
+                    <a href="/es/" aria-current="page">Inicio</a>
+                
+                    
+                    
+                    <a href="/es/projects/">Proyectos</a>
+                
+                    
+                    
+                    <a href="/es/about/">Sobre mí</a>
+                
+            </nav>
+            <div class="options">
+                <button type="button" id="theme" hidden aria-label="Cambiar entre claro y oscuro" title="Cambiar entre claro y oscuro">
+                    <svg class="to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+                    <svg class="to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+                </button>
+                
+                    
+                        
+                    
+                        
+                            <a lang="en" hreflang="en" title="English" href="https://juanbri.es/">en</a>
+                        
+                    
+                
+            </div>
+        </div>
+    
+    <header>
+        
+    <div class="title-header">
+            <h1>Juan Brieva Ramírez</h1>
+            
+    </div>
+
+    </header>
+    <main>
+        
+    <p>¡Hola! Soy Juan, matemático con formación en <strong>Matemáticas</strong> e <strong>Ingeniería Física</strong>. En septiembre de 2026 defendí mi <a href="/es/projects/tfm/">trabajo de fin de máster</a> en el M2 de Matemáticas Fundamentales de la <a rel="noopener" target="_blank" href="https://u-paris.fr/">Université Paris Cité</a> y el <a rel="noopener" target="_blank" href="https://www.imj-prg.fr/">IMJ-PRG</a>, gracias al apoyo de una beca <a rel="noopener" target="_blank" href="https://sciencesmaths-paris.fr/en/pgsm-master">PGSM Master</a>.</p>
+<p>Mis intereses académicos son amplios y se sitúan entre la geometría, el álgebra, la teoría de números y la física matemática. Últimamente he trabajado en geometría simpléctica y, en particular, en <a href="/es/projects/stratified-singular-symplectic-reduction/">reducción simpléctica singular</a>. Cursé mis estudios de grado en el <a rel="noopener" target="_blank" href="https://cfis.upc.edu/">CFIS</a>-<a rel="noopener" target="_blank" href="https://upc.edu/es">UPC</a>, en <em>Barcelona</em>, y he investigado en instituciones como la <a rel="noopener" target="_blank" href="https://www.ox.ac.uk/">Universidad de Oxford</a> y el <a rel="noopener" target="_blank" href="https://www.icmat.es/">ICMAT</a>. Fuera de lo académico, también me interesan la informática, la filosofía, la literatura, el cine ¡y mucho más!</p>
+
+    
+    <h2>Artículos y trabajos</h2>
+    
+    
+        <article class="entry">
+            <div class="when">2026</div>
+            <div>
+                <h3><a href="https://juanbri.es/es/projects/stratified-singular-symplectic-reduction/">Stratified singular symplectic reduction</a></h3>
+                <p class="detail">Preprint. Con Andrew Dancer y Eva Miranda. Reducción b<sup>m</sup>-simpléctica cuando la acción del grupo no es libre.</p>
+            </div>
+        </article>
+    
+        <article class="entry">
+            <div class="when">2026</div>
+            <div>
+                <h3><a href="https://juanbri.es/es/projects/tfm/">Stratified b<sup>m</sup>-symplectic spaces and automata group actions</a></h3>
+                <p class="detail">Trabajo de Fin de Máster. Espacios con dos tipos de singularidad a la vez, y grupos de autómatas que actúan sobre el árbol binario.</p>
+            </div>
+        </article>
+    
+        <article class="entry">
+            <div class="when">2025</div>
+            <div>
+                <h3><a href="https://juanbri.es/es/projects/tfg/">From symplectic geometry and group actions to singular symplectic structures</a></h3>
+                <p class="detail">Trabajo de Fin de Grado. Reducción simpléctica cuando la acción del grupo no es libre, y el caso del fibrado cotangente de un grupo de Lie.</p>
+            </div>
+        </article>
+    
+
+
+    </main>
+    <footer>
+        <a href="mailto:juanbrieva@gmail.com">juanbrieva@gmail.com</a>
+        <a href="/CV.pdf">CV</a>
+    </footer>
+    <script>
+        const themeButton = document.getElementById("theme");
+        if (themeButton) {
+            themeButton.hidden = false;
+            themeButton.addEventListener("click", () => {
+                const root = document.documentElement;
+                const next = root.dataset.theme === "light" ? "dark" : "light";
+                root.dataset.theme = next;
+                try { localStorage.setItem("theme", next); } catch (e) {}
+            });
+        }
+    </script>
+</body>
+
+
+</html>
