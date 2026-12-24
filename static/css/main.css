@@ -221,6 +221,12 @@ footer {
     min-width: 0;
 }
 
+.download {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+}
+
 li {
     margin-bottom: 0.5rem;
 }

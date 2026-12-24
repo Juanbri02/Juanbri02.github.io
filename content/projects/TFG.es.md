@@ -15,4 +15,4 @@ La versión original entregada para su evaluación puede encontrarse [aquí](htt
 
 {% end %}
 
-<a href="/projects/TFG/TFG.pdf" download>Descargar PDF</a>
+<a class="download" href="/projects/TFG/TFG.pdf" download>Descargar PDF</a>

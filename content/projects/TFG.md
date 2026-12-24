@@ -15,4 +15,4 @@ The version originally submitted for grading can be found [here](https://upcommo
 
 {% end %}
 
-<a href="/projects/TFG/TFG.pdf" download>Download PDF</a>
+<a class="download" href="/projects/TFG/TFG.pdf" download>Download PDF</a>

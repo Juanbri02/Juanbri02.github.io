@@ -5,7 +5,7 @@ title = "About"
 head_title = "About"
 +++
 
-I am a mathematician who has worked mainly in symplectic geometry. My research so far deals with symplectic reduction in singular settings: what remains of a symplectic manifold after dividing by its symmetries, when the action is not free or the symplectic form itself has singularities. You can find my full CV [here](/CV.pdf)
+I am a mathematician who has worked mainly in symplectic geometry. My research so far deals with symplectic reduction in singular settings: what remains of a symplectic manifold after dividing by its symmetries, when the action is not free or the symplectic form itself has singularities. You can find my full CV [here](/CV.pdf).
 
 ## Education
 
