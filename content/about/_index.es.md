@@ -5,7 +5,7 @@ title = "Sobre mí"
 head_title = "Sobre mí"
 +++
 
-Soy matemático y trabajo principalmente en geometría simpléctica. Hasta ahora mi investigación ha tratado la reducción simpléctica en contextos singulares: qué queda de una variedad simpléctica al dividir por sus simetrías cuando la acción no es libre o cuando la propia forma simpléctica tiene singularidades.
+¿Hola! Soy un matemático que ha trabajado principalmente en geometría simpléctica. Hasta ahora mi investigación ha tratado la reducción simpléctica en contextos singulares: qué queda de una variedad simpléctica al dividir por sus simetrías cuando la acción no es libre o cuando la propia forma simpléctica tiene singularidades.
 
 ## Formación
 
@@ -23,7 +23,7 @@ Soy matemático y trabajo principalmente en geometría simpléctica. Hasta ahora
 J. Brieva, A. Dancer, E. Miranda, [*Stratified singular symplectic reduction*](/es/projects/stratified-singular-symplectic-reduction/), [arXiv:2612.05395](https://arxiv.org/abs/2612.05395).
 {% end %}
 
-## Experiencia investigadora
+## Experiencia en investigación
 
 {% entry(when="2024 – 2025") %}
 **Mathematical Institute, Universidad de Oxford**. Investigación de grado sobre la reducción simpléctica singular del fibrado cotangente de grupos de Lie, con Andrew Dancer.

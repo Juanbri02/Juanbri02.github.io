@@ -5,7 +5,7 @@ title = "About"
 head_title = "About"
 +++
 
-I am a mathematician working mainly in symplectic geometry. My research so far deals with symplectic reduction in singular settings: what remains of a symplectic manifold after dividing by its symmetries, when the action is not free or the symplectic form itself has singularities.
+Hello! I am a mathematician who has worked mainly in symplectic geometry. My research so far deals with symplectic reduction in singular settings: what remains of a symplectic manifold after dividing by its symmetries, when the action is not free or the symplectic form itself has singularities.
 
 ## Education
 
@@ -20,7 +20,7 @@ I am a mathematician working mainly in symplectic geometry. My research so far d
 ## Publications and preprints
 
 {% entry(when="2026") %}
-J. Brieva, A. Dancer, E. Miranda, [*Stratified singular symplectic reduction*](/projects/stratified-singular-symplectic-reduction/), [arXiv:2612.05395](https://arxiv.org/abs/2612.05395).
+J. Brieva, A. Dancer, E. Miranda, [*Stratified singular symplectic reduction*](/projects/stratified-singular-symplectic-reduction/). [View on arXiv](https://arxiv.org/abs/2612.05395).
 {% end %}
 
 ## Research experience
