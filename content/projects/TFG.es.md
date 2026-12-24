@@ -11,7 +11,7 @@ kind = "Trabajo de Fin de Grado"
 
 Desarrollé este proyecto bajo la dirección conjunta de [Andrew Dancer](https://www.maths.ox.ac.uk/people/andrew.dancer), del Mathematical Institute de la Universidad de Oxford, y [Eva Miranda](https://web.mat.upc.edu/eva.miranda/nova/), del laboratorio [SYMCREA](https://sites.google.com/upc.edu/symcrea/) de la Universitat Politècnica de Catalunya, durante el curso 24/25. Trata temas de geometría simpléctica, con especial atención a la reducción simpléctica singular. El texto está en inglés.
 
-La versión original entregada para su evaluación puede encontrarse [aquí](https://upcommons.upc.edu/); la de esta página es una versión posterior, corregida y actualizada para mayor claridad.
+La versión original entregada para su evaluación puede encontrarse [aquí](https://upcommons.upc.edu/entities/publication/43b4a816-cacd-4dd4-8d09-4b3d1ddbb1a4); la de esta página es una versión posterior, corregida y actualizada para mayor claridad.
 
 {% end %}
 

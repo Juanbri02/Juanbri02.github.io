@@ -5,7 +5,7 @@ title = "Sobre mí"
 head_title = "Sobre mí"
 +++
 
-¿Hola! Soy un matemático que ha trabajado principalmente en geometría simpléctica. Hasta ahora mi investigación ha tratado la reducción simpléctica en contextos singulares: qué queda de una variedad simpléctica al dividir por sus simetrías cuando la acción no es libre o cuando la propia forma simpléctica tiene singularidades.
+Soy un matemático que ha trabajado principalmente en geometría simpléctica. Hasta ahora mi investigación ha tratado la reducción simpléctica en contextos singulares: qué queda de una variedad simpléctica al dividir por sus simetrías cuando la acción no es libre o cuando la propia forma simpléctica tiene singularidades.
 
 ## Formación
 
