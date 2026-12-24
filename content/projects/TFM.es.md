@@ -9,7 +9,7 @@ kind = "Trabajo de Fin de Máster"
 
 {% pdf_preview(path="/projects/TFM/TFM.pdf", image="/projects/TFM/TFM-frontpage.jpg", alt="Portada del TFM") %}
 
-La reducción simpléctica toma como hipótesis en general que el espacio de fases es una variedad simpléctica y que el grupo actúa libremente. Este trabajo estudia qué ocurre más allá de esas hipótesis, en dos partes:
+La reducción simpléctica asume como hipótesis, en general, que el espacio de fases es una variedad simpléctica y que el grupo actúa libremente. Este trabajo estudia qué ocurre más allá de esas hipótesis, en dos partes:
 
 - **Espacios *b<sup>m</sup>*-simplécticos estratificados.** Da una definición de espacios que presentan dos tipos de degeneración a la vez: los estratos que producen las acciones no libres y una *b<sup>m</sup>*-singularidad a lo largo de una hipersuperficie. Es un primer paso hacia una teoría de reducción para ellos.
 - **Acciones de grupos de autómatas.** Estudia si las acciones de los grupos generados por autómatas finitos sobre el árbol binario pueden realizarse en una variedad diferenciable, o en un espacio estratificado diferenciable.

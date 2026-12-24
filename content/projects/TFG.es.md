@@ -1,7 +1,7 @@
 +++
 title = "From symplectic geometry and group actions to singular symplectic structures"
 description = "Reducción simpléctica cuando la acción del grupo no es libre, y el caso del fibrado cotangente de un grupo de Lie."
-date = 2025-03-06
+date = 2025-05-06
 
 [extra]
 kind = "Trabajo de Fin de Grado"
@@ -9,7 +9,7 @@ kind = "Trabajo de Fin de Grado"
 
 {% pdf_preview(path="/projects/TFG/TFG.pdf", image="/projects/TFG/TFG-frontpage.jpg", alt="Portada del TFG") %}
 
-La reducción simpléctica aprovecha las simetrías de una variedad simpléctica para reducir su dimensión. Cuando la acción del grupo no es libre, el espacio reducido deja de ser una variedad y pasa a ser un espacio estratificado: una unión de variedades simplécticas que encajan entre sí. Este trabajo estudia ese caso singular, en tres partes:
+La reducción simpléctica aprovecha las simetrías de una variedad simpléctica para reducir su dimensión. Cuando la acción no es libre, el espacio reducido no es una variedad, si no un espacio estratificado: una unión de variedades simplécticas que encajan entre sí. Este trabajo estudia ese caso singular, en tres partes:
 
 - **Reducción singular.** Repasa la reducción clásica de Marsden–Weinstein y su generalización a acciones no libres, debida a Sjamaar y Lerman.
 - **El fibrado cotangente de un grupo de Lie.** Para un grupo de Lie compacto *G* con toro maximal *T*, la reducción de *T\*G* por *T*&nbsp;×&nbsp;*T* es un espacio simpléctico estratificado cuya estratificación solo depende del álgebra de Lie de *G* y se describe mediante subsistemas de raíces. También estudia la reducción por la acción diagonal de *G*.

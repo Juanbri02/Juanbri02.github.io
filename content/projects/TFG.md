@@ -1,7 +1,7 @@
 +++
 title = "From symplectic geometry and group actions to singular symplectic structures"
 description = "Symplectic reduction when the group action is not free, and the case of the cotangent bundle of a Lie group."
-date = 2025-03-06
+date = 2025-05-06
 
 [extra]
 kind = "Undergraduate thesis"
@@ -15,7 +15,7 @@ Symplectic reduction uses the symmetries of a symplectic manifold to lower its d
 - **The cotangent bundle of a Lie group.** For a compact Lie group *G* with maximal torus *T*, the reduction of *T\*G* by *T*&nbsp;×&nbsp;*T* is a stratified symplectic space whose stratification depends only on the Lie algebra of *G* and can be described through root subsystems. The reduction by the diagonal action of *G* is also studied.
 - ***b<sup>m</sup>*-symplectic manifolds.** A review of reduction when the symplectic form itself has singularities along a hypersurface, and a proposal to extend it to non-free actions, a question taken up later in [this paper](/projects/stratified-singular-symplectic-reduction/).
 
-I developed this project under the joint supervision of professor [Andrew Dancer](https://www.maths.ox.ac.uk/people/andrew.dancer) at the Mathematical Institute of the University of Oxford, and [Eva Miranda](https://web.mat.upc.edu/eva.miranda/nova/) at the [SYMCREA](https://sites.google.com/upc.edu/symcrea/) lab of the Polytechnic University of Catalonia during the 24/25 academic year.
+This project was developed under the joint supervision of professor [Andrew Dancer](https://www.maths.ox.ac.uk/people/andrew.dancer) at the Mathematical Institute of the University of Oxford, and [Eva Miranda](https://web.mat.upc.edu/eva.miranda/nova/) at the [SYMCREA](https://sites.google.com/upc.edu/symcrea/) lab of the Polytechnic University of Catalonia during the 24/25 academic year.
 
 The version originally submitted for grading can be found [here](https://upcommons.upc.edu/entities/publication/43b4a816-cacd-4dd4-8d09-4b3d1ddbb1a4); the one on this page is a later version that has been corrected and updated for clarity.
 
