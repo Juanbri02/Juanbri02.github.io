@@ -1,6 +1,5 @@
 +++
 title = "About"
-description = "More about me"
 
 [extra]
 head_title = "About"
@@ -10,32 +9,72 @@ I am a mathematician working mainly in symplectic geometry. My research so far d
 
 ## Education
 
-- **M2 Master in Fundamental Mathematics** (2025 – 2026). Université Paris Cité, IMJ-PRG. Thesis: [Stratified b<sup>m</sup>-symplectic spaces and automata group actions](/projects/tfm/), supervised by Eva Miranda and Andrzej Żuk.
-- **Double Bachelor's Degree in Mathematics and Engineering Physics** (2020 – 2025). CFIS, Universitat Politècnica de Catalunya. Thesis: [From symplectic geometry and group actions to singular symplectic structures](/projects/tfg/), supervised by Andrew Dancer and Eva Miranda.
+{% entry(when="2025 – 2026") %}
+**M2 Master in Fundamental Mathematics**. Université Paris Cité, IMJ-PRG. Thesis: [Stratified b<sup>m</sup>-symplectic spaces and automata group actions](/projects/tfm/), supervised by Eva Miranda and Andrzej Żuk.
+{% end %}
+
+{% entry(when="2020 – 2025") %}
+**Double Bachelor's Degree in Mathematics and Engineering Physics**. CFIS, Universitat Politècnica de Catalunya. Thesis: [From symplectic geometry and group actions to singular symplectic structures](/projects/tfg/), supervised by Andrew Dancer and Eva Miranda.
+{% end %}
 
 ## Publications and preprints
 
-- J. Brieva, A. Dancer, E. Miranda, [*Stratified singular symplectic reduction*](/projects/stratified-singular-symplectic-reduction/), [arXiv:2612.05395](https://arxiv.org/abs/2612.05395) (2026).
+{% entry(when="2026") %}
+J. Brieva, A. Dancer, E. Miranda, [*Stratified singular symplectic reduction*](/projects/stratified-singular-symplectic-reduction/), [arXiv:2612.05395](https://arxiv.org/abs/2612.05395).
+{% end %}
 
 ## Research experience
 
-- **Mathematical Institute, University of Oxford** (2024 – 2025). Undergraduate research on the singular symplectic reduction of the cotangent bundle of Lie groups, with Andrew Dancer.
-- **ICMAT** (summer 2024). Project on Beltrami fields, with Daniel Peralta-Salas.
-- **ICMAT** (summer 2023). Project on elliptic curves, with Daniel Macías Castillo.
-- **CRM** (summer 2022). Project on flexible polyhedra and the Bellows Conjecture, with Martin Sombra.
+{% entry(when="2024 – 2025") %}
+**Mathematical Institute, University of Oxford**. Undergraduate research on the singular symplectic reduction of the cotangent bundle of Lie groups, with Andrew Dancer.
+{% end %}
+
+{% entry(when="Summer 2024") %}
+**ICMAT**. Project on Beltrami fields, with Daniel Peralta-Salas.
+{% end %}
+
+{% entry(when="Summer 2023") %}
+**ICMAT**. Project on elliptic curves, with Daniel Macías Castillo.
+{% end %}
+
+{% entry(when="Summer 2022") %}
+**CRM**. Project on flexible polyhedra and the Bellows Conjecture, with Martin Sombra.
+{% end %}
 
 ## Teaching
 
-- **Student mentor**, CFIS (2023 – 2024).
-- **Teaching assistant** in Single Variable Calculus, UPC (autumn 2022).
+{% entry(when="2023 – 2024") %}
+**Student mentor**, CFIS.
+{% end %}
+
+{% entry(when="Autumn 2022") %}
+**Teaching assistant** in Single Variable Calculus, UPC.
+{% end %}
 
 ## Scholarships and awards
 
-- PGSM Master scholarship, Fondation Sciences Mathématiques de Paris (2025 – 2026).
-- CFIS full tuition and accommodation scholarship, UPC.
-- Bronze medal at the International Mathematical Competition (2023 and 2024).
-- Honourable mention at the International Mathematical Olympiad (2019).
-- Gold (2019) and silver (2020) medals at the Spanish Mathematical Olympiad.
-- Silver medal at the Spanish Physics Olympiad (2020).
+{% entry(when="2025 – 2026") %}
+PGSM Master scholarship, Fondation Sciences Mathématiques de Paris.
+{% end %}
+
+{% entry(when="2020 – 2025") %}
+CFIS full tuition and accommodation scholarship, UPC.
+{% end %}
+
+{% entry(when="2023 and 2024") %}
+Bronze medal at the International Mathematical Competition.
+{% end %}
+
+{% entry(when="2019") %}
+Honourable mention at the International Mathematical Olympiad.
+{% end %}
+
+{% entry(when="2019 and 2020") %}
+Gold and silver medals at the Spanish Mathematical Olympiad.
+{% end %}
+
+{% entry(when="2020") %}
+Silver medal at the Spanish Physics Olympiad.
+{% end %}
 
 You can find my complete CV [here](/CV.pdf).

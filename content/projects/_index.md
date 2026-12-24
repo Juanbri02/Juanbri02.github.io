@@ -9,5 +9,3 @@ paginate_by = 25
 summary = "Papers, theses and other projects"
 head_title = "Projects"
 +++
-
-Here you can find some of the projects I have worked on.

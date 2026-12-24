@@ -9,5 +9,3 @@ paginate_by = 25
 summary = "Artículos, trabajos académicos y otros proyectos"
 head_title = "Proyectos"
 +++
-
-Aquí puedes encontrar algunos de los proyectos en los que he trabajado.

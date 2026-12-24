@@ -1,6 +1,10 @@
 +++
-title = "Paper: Stratified singular symplectic reduction"
+title = "Stratified singular symplectic reduction"
+description = "With Andrew Dancer and Eva Miranda. b<sup>m</sup>-symplectic reduction when the group action is not free."
 date = 2026-12-03
+
+[extra]
+kind = "Preprint"
 +++
 
 **Authors:** Juan Brieva, [Andrew Dancer](https://www.maths.ox.ac.uk/people/andrew.dancer), [Eva Miranda](https://web.mat.upc.edu/eva.miranda/nova/)

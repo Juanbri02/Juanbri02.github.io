@@ -1,0 +1,11 @@
+{% macro entries(pages) %}
+    {% for p in pages %}
+        <article class="entry">
+            <div class="when">{{ p.date | date(format="%Y") }}</div>
+            <div>
+                <h3><a href="{{ p.permalink | safe }}">{{ p.title | safe }}</a></h3>
+                <p class="detail">{% if p.extra.kind %}{{ p.extra.kind }}. {% endif %}{{ p.description | default(value="") | safe }}</p>
+            </div>
+        </article>
+    {% endfor %}
+{% endmacro entries %}

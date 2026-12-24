@@ -9,6 +9,12 @@
     {% block title %}
         <title>Juan Brieva</title>
     {% endblock title %}
+    <script>
+        // Before the first paint, so the page never flashes in the wrong theme
+        try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
     <link href="/css/main.css" rel="stylesheet">
     {% if current %}
         {% for t in current.translations %}
@@ -19,27 +25,23 @@
 
 
 <body>
-    <header>
-        {% block header %}{% endblock header %}
-    </header>
-    <nav>
-        {% block nav %}
-            <div class="navbar">
+    {% block nav %}
+        <div class="navbar">
+            <nav class="menu">
                 {% for navitem in config.extra.nav %}
                     {% set href = prefix ~ navitem.path %}
                     {% if lang == "es" %}{% set label = navitem.es %}{% else %}{% set label = navitem.en %}{% endif %}
-                    {% if section and section.path == href %}
-                        <span style="color: #ccc; text-decoration: underline; padding: 5px">{{ label }}</span>
-                    {% else %}
-                        <a style="padding: 5px" href="{{ href | safe }}">{{ label }}</a>
-                    {% endif %}
+                    <a href="{{ href | safe }}"{% if section and section.path == href %} aria-current="page"{% endif %}>{{ label }}</a>
                 {% endfor %}
+            </nav>
+            <div class="options">
+                <button type="button" id="theme" hidden><span class="to-light">{{ trans(key="light", lang=lang) }}</span><span class="to-dark">{{ trans(key="dark", lang=lang) }}</span></button>
                 {% if current and current.translations | length > 1 %}
-                    <span class="navlang">
+                    <span>
                         {% for t in current.translations | sort(attribute="lang") %}
                             {% if not loop.first %}|{% endif %}
                             {% if t.lang == lang %}
-                                <span>{{ t.lang }}</span>
+                                <span class="current">{{ t.lang }}</span>
                             {% else %}
                                 <a lang="{{ t.lang }}" hreflang="{{ t.lang }}" title="{{ trans(key="switch_language", lang=lang) }}" href="{{ t.permalink | safe }}">{{ t.lang }}</a>
                             {% endif %}
@@ -47,12 +49,26 @@
                     </span>
                 {% endif %}
             </div>
-            <hr>
-        {% endblock nav %}
-    </nav>
+        </div>
+    {% endblock nav %}
+    <header>
+        {% block header %}{% endblock header %}
+    </header>
     <main>
         {% block content %} {% endblock %}
     </main>
+    <script>
+        const themeButton = document.getElementById("theme");
+        if (themeButton) {
+            themeButton.hidden = false;
+            themeButton.addEventListener("click", () => {
+                const root = document.documentElement;
+                const next = root.dataset.theme === "light" ? "dark" : "light";
+                root.dataset.theme = next;
+                try { localStorage.setItem("theme", next); } catch (e) {}
+            });
+        }
+    </script>
 </body>
 
 

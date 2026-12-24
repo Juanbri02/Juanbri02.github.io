@@ -1,20 +1,22 @@
 {% extends "base.html" %}
+{% import "macros.html" as macros %}
 
 {% block title %}
     <title>{{ section.extra.head_title }} | Juan Brieva</title>
 {% endblock title %}
 
 {% block header %}
-    <div class="title-header-outer">
-        <div class="title-header-inner">
+    <div class="title-header">
             <h1>{{ section.title }}</h1>
             {% if section.description %}
             <p>{{ section.description }}</p>
             {% endif %}
-        </div>
     </div>
 {% endblock header %}
 
 {% block content %}
     {{ section.content | safe }}
+    {% if lang == "es" %}{% set projects = get_section(path="projects/_index.es.md") %}{% else %}{% set projects = get_section(path="projects/_index.md") %}{% endif %}
+    <h2>{{ trans(key="papers_and_theses", lang=lang) }}</h2>
+    {{ macros::entries(pages=projects.pages) }}
 {% endblock content %}

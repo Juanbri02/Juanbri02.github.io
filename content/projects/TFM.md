@@ -1,14 +1,13 @@
 +++
-title = "Master's Thesis"
+title = "Stratified b<sup>m</sup>-symplectic spaces and automata group actions"
+description = "Spaces that carry two kinds of singularity at once, and automata groups acting on the binary tree."
 date = 2026-09-25
 
 [extra]
-head_title = "TFM"
+kind = "Master's thesis"
 +++
 
 {% pdf_preview(path="/projects/TFM/TFM.pdf", image="/projects/TFM/TFM-frontpage.jpg", alt="Master's thesis cover") %}
-
-## Stratified b<sup>m</sup>-symplectic spaces and automata group actions
 
 I wrote this thesis for the M2 of Fundamental Mathematics at Université Paris Cité, under the supervision of [Eva Miranda](https://web.mat.upc.edu/eva.miranda/nova/) (Universitat Politècnica de Catalunya) and Andrzej Żuk (Université Paris Cité), and defended it in September 2026.
 

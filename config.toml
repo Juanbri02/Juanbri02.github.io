@@ -45,8 +45,9 @@ smart_punctuation = true
 bottom_footnotes = true
 
 [translations]
-minutes = "min"
-back_to_top = "back to top"
+light = "light"
+dark = "dark"
+papers_and_theses = "Papers and theses"
 switch_language = "Español"
 
 [languages.es]
@@ -54,8 +55,9 @@ title = "Web de Juan Brieva"
 description = "Mi página web personal"
 
 [languages.es.translations]
-minutes = "min"
-back_to_top = "volver arriba"
+light = "claro"
+dark = "oscuro"
+papers_and_theses = "Artículos y trabajos"
 switch_language = "English"
 
 [extra]

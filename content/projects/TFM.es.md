@@ -1,14 +1,13 @@
 +++
-title = "Trabajo de Fin de Máster"
+title = "Stratified b<sup>m</sup>-symplectic spaces and automata group actions"
+description = "Espacios con dos tipos de singularidad a la vez, y grupos de autómatas que actúan sobre el árbol binario."
 date = 2026-09-25
 
 [extra]
-head_title = "TFM"
+kind = "Trabajo de Fin de Máster"
 +++
 
 {% pdf_preview(path="/projects/TFM/TFM.pdf", image="/projects/TFM/TFM-frontpage.jpg", alt="Portada del TFM") %}
-
-## Stratified b<sup>m</sup>-symplectic spaces and automata group actions
 
 Escribí este trabajo para el M2 de Matemáticas Fundamentales de la Université Paris Cité, bajo la dirección de [Eva Miranda](https://web.mat.upc.edu/eva.miranda/nova/) (Universitat Politècnica de Catalunya) y Andrzej Żuk (Université Paris Cité), y lo defendí en septiembre de 2026. El texto está en inglés.
 

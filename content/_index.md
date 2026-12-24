@@ -1,6 +1,5 @@
 +++
-title = "Welcome to my website!"
-description = "Juan Brieva Ramírez"
+title = "Juan Brieva Ramírez"
 
 [extra]
 head_title = "Home"
@@ -10,6 +9,4 @@ I'm Juan, a mathematician with a background in **Mathematics** and **Engineering
 
 My academic interests are broad, and lie between geometry, algebra, number theory, and mathematical physics. Lately I have been working on symplectic geometry, and in particular on [singular symplectic reduction](/projects/stratified-singular-symplectic-reduction/). I studied my undergraduate degrees at [CFIS](https://cfis.upc.edu/en)-[UPC](https://upc.edu/en) in *Barcelona*, and I have pursued research at institutions such as the [University of Oxford](https://www.ox.ac.uk/) and [ICMAT](https://www.icmat.es/). Outside academia I am also interested in computer science, philosophy, literature, and cinema.
 
-## Contact
-
-- Email: [juanbrieva@gmail.com](mailto:juanbrieva@gmail.com)
+Email: [juanbrieva@gmail.com](mailto:juanbrieva@gmail.com) · [CV](/CV.pdf)
