@@ -54,7 +54,7 @@ bottom_footnotes = true
 [extra]
 # Pages included in the navBar
 nav = [	{ path = "/", en = "Home", es = "Inicio" },
-		{ path = "/blog/", en = "Blog", es = "Blog" },
+#		{ path = "/blog/", en = "Blog", es = "Blog" },
 		{ path = "/projects/", en = "Projects", es = "Proyectos" }, 
 		{ path = "/about/", en = "About", es = "Sobre mí" },
 	]
